@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "bcbae3a41181241b343999ac",
+  "owner": "huyrg2721",
+  "repo": "page-998b25ed4f19adb194444ab8",
+  "title": "佩奇(Nexitally)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "998b25ed4f19adb194444ab8",
+      "a": "佩奇(Nexitally)",
+      "b": "稳定全球clash加速器",
+      "entity": "佩奇(Nexitally)",
+      "brand": "佩奇(Nexitally)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "4c49747890cfe30150aaf98a500f812e38ab7c341599c49dcf304e5e9529989f",
+      "content": {
+        "primary_entity": "佩奇(Nexitally)",
+        "keyword1": "佩奇(Nexitally)",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "Clash、Shadowrocket、Stash 等客户端按设备选择，订阅导入方式各有不同。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "按设备数量与流量需求挑选套餐，导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐再配置",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版和团队版三档订阅，覆盖 3 台到 20 台设备同时在线，月付 100GB 至 1000GB 流量，适合个人多设备与小型团队按需选择。",
+          "AI_FEATURES_INTRO": "从流量、设备数和线路类型三个角度对比套餐，更容易找到匹配项。",
+          "AI_FEATURES_TITLE": "套餐选择参考",
+          "AI_FEATURE_TEXT_1": "基础版 100GB 适合 3 台设备；旗舰版 300GB 覆盖 5 台设备；团队版 1000GB 支持 20 台设备。",
+          "AI_FEATURE_TEXT_2": "旗舰版含 IPLC 专线优化，团队版提供 VIP 高带宽节点，对流媒体和低延迟有不同侧重。",
+          "AI_FEATURE_TEXT_3": "按年付比月付节省约两个月费用，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_FEATURE_TITLE_1": "流量与设备匹配",
+          "AI_FEATURE_TITLE_2": "线路类型差异",
+          "AI_FEATURE_TITLE_3": "订阅周期选择",
+          "AI_GUIDE_INTRO": "先确认设备数量和流量用量，再对照订阅周期与客户端文档完成配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "佩奇(Nexitally)提供多档订阅方案，覆盖个人设备到团队协作场景。先看同时在线设备数，再看每月流量是否够用，最后按客户端文档导入订阅地址，就能在 Clash 等工具中正常使用。",
+          "AI_HERO_SUBTITLE": "多设备订阅，按需选套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "月付 15 元起，年付更划算",
+          "AI_HIGHLIGHT_3": "IPLC 专线与 VIP 节点可选",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，按年付分别 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "按常用设备数量与月度流量预估，从基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TEXT_2": "确认所选套餐的同时在线设备数、流量额度与线路类型是否满足使用场景。",
+          "AI_STEP_TEXT_3": "依照 Clash 或所选客户端文档，导入订阅地址并完成一次连接测试。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "佩奇订阅，按需选档",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "佩奇(Nexitally)套餐可以中途更换吗？",
+          "AI_FAQ_ANSWER_1": "可以根据使用情况更换套餐档位，具体升级或降级规则以订阅时的说明为准，更换后流量与设备数按新套餐执行。",
+          "AI_FAQ_QUESTION_2": "一个订阅最多能在几台设备上使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备同时在线，旗舰版5台，团队版20台。超出数量可能导致连接受限，建议按实际设备数选择档位。",
+          "AI_FAQ_QUESTION_3": "年付和月付有什么区别？",
+          "AI_FAQ_ANSWER_3": "年付一次性支付全年费用，折算下来比按月支付更节省，例如基础版月付¥15，年付¥150；旗舰版月付¥35，年付¥350。",
+          "AI_FAQ_QUESTION_4": "支持哪些客户端导入订阅？",
+          "AI_FAQ_ANSWER_4": "常见客户端如Clash、Shadowrocket、V2rayN等可参考各自文档导入订阅链接或配置文件，建议选择设备系统对应的客户端。",
+          "AI_FAQ_QUESTION_5": "流量用完了会怎样？",
+          "AI_FAQ_ANSWER_5": "当月流量用尽后连接可能暂停，可以等待下月重置或更换更高流量档位，具体处理方式以订阅说明为准。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "ydkxkj.com",
+    "host": "ydkxkj.com"
+  },
+  "file_hashes": {
+    "index.html": "4874a36d692578054794dffce850d13cfa8aa699751395691e5149620b7f13ae",
+    "sitemap.xml": "a873cf6d8061472c5ee98560d8bc73bf9562f6b72b29a814df72fc04d5247f9c",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "db4d229e556ea0529b49b8e42a753ebb009276a0c3e157fca7d2e00fa2926d1a",
+    "robots.txt": "03440620b3a31b107122b7cf05f143ef6b7a10f2bcb7fffc7616848f90f09af3",
+    "eae8b3e944e6e8222e8fb0fa82175b65.txt": "7df8eac5c9a866357db1fe41adabc66c4e2738f3f27cef1c9dda0a954e632df1"
+  },
+  "revision": "a537b10c50170488a365204cbc14fba6157aa7f8cce3937f1bad904a3bc70e60"
+}
